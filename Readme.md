@@ -11,7 +11,7 @@
 - 🔗 **Portfolio:** [View Portfolio](https://portfolio-7hdn.onrender.com)
 - 💼 **LinkedIn:** [Connect on LinkedIn](https://linkedin.com/in/rajnish-kumar-singh-a83b41251)
 - 💻 **GitHub:** [rajnishsingh777](https://github.com/rajnishsingh777)
-- 🧠 **GeeksforGeeks:** [My GFG Profile]([https://auth.geeksforgeeks.org/user/YOUR_GFG_USERNAME](https://www.geeksforgeeks.org/user/rajnish96dbns))
+- 🧠 **GeeksforGeeks:** [My GFG Profile](https://auth.geeksforgeeks.org/user/rajnish96dbns)
 
 
 
